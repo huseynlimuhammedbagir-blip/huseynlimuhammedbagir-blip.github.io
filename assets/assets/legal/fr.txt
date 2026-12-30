@@ -1,0 +1,59 @@
+== privacy
+Cette page explique quelles données {app} recueille, à quoi elles servent et comment les supprimer. L’application ne contient ni publicité ni système de suivi, et vos données ne sont pas vendues.
+# Données recueillies
+- Compte : un numéro de compte attribué par l’application. Si vous vous connectez, également votre adresse e-mail ; avec Google, également le nom et l’adresse de l’image de votre compte Google. Les autres joueurs ne les voient pas.
+- Profil : le nom, le pays et la photo que vous indiquez vous-même. Si vous indiquez votre identifiant FIDE, aussi l’identifiant, votre nom à la FIDE et votre titre. Le titre est vérifié sur votre page du site de la FIDE et d’après vos parties classées, et il est visible par tous ; les autres joueurs ne voient pas l’identifiant.
+- Jeu : votre niveau, vos parties, votre classement, vos ligues, récompenses, amis, votre club et vos parties simultanées.
+- Académie : vos nom et prénom, groupes, devoirs, notes, présences, participation aux cours en direct et remarques du professeur.
+- Publications : vos articles de blog et de club, vos mentions « J’aime » et les signalements que vous envoyez.
+- Données techniques : votre dernière présence en ligne et la latence de votre connexion. Le journal du serveur conserve aussi votre adresse IP pendant une durée limitée.
+# Ce qui reste sur votre appareil
+- Les réglages, la progression dans les leçons, les parties contre l’ordinateur et les analyses sont conservés uniquement sur votre appareil. Si la sauvegarde Android est activée, ils peuvent aussi se trouver dans votre propre compte Google.
+# Utilisation
+- Pour vous permettre de jouer en ligne, afficher votre profil et vos résultats, faire fonctionner les clubs et les académies, et protéger les joueurs contre les insultes et le jeu déloyal.
+# Qui peut les voir
+- Tout le monde : vos nom, pays, photo, classement, ligue, récompenses, articles de blog et parties en cours. Une photo n’est affichée qu’après vérification par un modérateur.
+- Vos amis et vos professeurs : l’historique de vos parties.
+- Les professeurs de l’académie : vos notes et vos devoirs. Un parent ayant reçu un code du professeur ne voit que les résultats de son enfant.
+# Autres services
+- Supabase : le serveur où sont conservées les données, et la connexion au compte.
+- Google : la connexion avec Google et l’envoi du code de connexion par e-mail.
+- Stockfish : à la première ouverture de l’analyse par ordinateur, le fichier du moteur est téléchargé depuis tests.stockfishchess.org.
+- Kamil (si vous l’activez) : le micro s’active quand vous appuyez sur le bouton. Après une réponse à voix haute, Kamil attend quelques secondes la suite de la conversation ; si rien n’est dit, le micro s’éteint. Si « {speech} » est téléchargé, vos paroles sont converties en texte sur l’appareil lui-même et le son n’est envoyé nulle part. Sinon, le service de reconnaissance vocale de votre téléphone ou navigateur s’en charge (en général Google sur Android, Apple sur iPhone) ; le son peut être envoyé aux serveurs de cette entreprise. L’application ne conserve pas le son de vos paroles et ne l’envoie pas à son propre serveur. Les réponses sont préparées sur votre appareil ; vos questions ne sont pas envoyées à un serveur. Les réponses en azerbaïdjanais sont lues par la voix propre à l’application, dans les autres langues par le service vocal de votre appareil.
+- Ce que Kamil retient : votre nom, vos questions et les réponses et, si vous avez activé « {onlyMe} », un échantillon de 3 secondes de votre voix tiré de ce que vous avez dit. Tout cela reste sur votre appareil ; l’application ne l’envoie pas à un serveur. Le nom et la conversation peuvent figurer dans la sauvegarde de votre téléphone (Google, iCloud), pas l’échantillon de voix. Vous pouvez tout supprimer dans {settings} › {kamil}.
+- {helper} (si vous l’activez) : le microphone fonctionne comme avec Kamil et les commandes sont exécutées sur votre appareil. Si « {online} » est activé, l’enregistrement de votre phrase et des mots d’échecs qui aident à la reconnaître sont envoyés par notre serveur au service de reconnaissance vocale de Google. Notre serveur ne conserve ni le son ni le texte et compte seulement la durée quotidienne de parole ; Google les traite selon ses propres règles. Vos autres questions, les quatre dernières questions et réponses et la position sur l’échiquier ouvert sont envoyées par notre serveur à un service d’IA (Anthropic ou OpenAI). Votre voix, votre nom et votre adresse e-mail n’y sont pas envoyés. Notre serveur ne conserve que le nombre quotidien de questions, pas les questions elles-mêmes ; le service d’IA peut les conserver pendant la durée prévue par ses règles. N’indiquez pas de données personnelles dans vos questions. L’IA peut se tromper. Si vous activez « Hey Rocky », le microphone fonctionne tant que l’application est à l’écran et n’attend que ces mots : le son est vérifié sur votre appareil, n’est ni conservé ni envoyé, et le microphone est coupé pendant les parties contre des personnes.
+- Cours en direct : le son n’est transmis que lorsque vous activez vous-même le microphone, et l’écran que lorsque le professeur le partage. La caméra ne fonctionne elle aussi que lorsque vous l’activez vous-même : celle du professeur est vue par tous les participants, celle d’un élève par le professeur seulement. Le son et l’image circulent chiffrés, directement entre les appareils des participants ou, si la connexion directe est impossible, par un serveur relais ; ils ne sont ni enregistrés ni conservés. Des serveurs de Google et de Cloudflare servent à établir la connexion. Ces serveurs et les appareils des participants peuvent voir votre adresse IP. Les participants voient leurs noms respectifs et, lorsque le professeur partage son écran, tout ce qui s’y affiche, notifications comprises.
+- Les liens vers les actualités et YouTube ouvrent d’autres sites, soumis à leurs propres règles.
+- Les serveurs de ces services peuvent se trouver dans d’autres pays.
+# Durée de conservation et suppression
+- Les données sont conservées tant que vous avez un compte. Vous pouvez le supprimer à tout moment dans l’application : {settings} › {account} › {delete}.
+- Le profil, l’e-mail, la photo, le classement, les amis, les publications et les données de l’académie sont supprimés immédiatement. Les parties jouées restent dans l’historique de vos adversaires, mais sans votre nom. Les données supprimées peuvent rester pendant une durée limitée dans les sauvegardes et le journal du serveur.
+# Vos droits
+- Vous pouvez consulter et modifier vos données dans l’application. Pour en recevoir une copie, les faire corriger ou supprimer, écrivez-nous.
+# Enfants
+- Les enfants de moins de 13 ans ne peuvent utiliser l’application qu’avec l’autorisation de leurs parents. Si les données d’un enfant ont été saisies sans autorisation, écrivez-nous et nous les supprimerons.
+# Sécurité
+- Les données sont transmises par une connexion chiffrée (HTTPS). Le serveur vérifie qui a le droit de voir quoi.
+# Modifications
+- Si cette politique change, le nouveau texte et sa date sont affichés sur cette page.
+== terms
+En créant un profil dans {app}, vous acceptez ces conditions.
+# Compte
+- Votre nom ne doit ni tromper ni insulter personne. Vous êtes responsable de ce qui est fait avec votre compte. Il est interdit d’ouvrir plusieurs comptes pour augmenter son classement.
+# Jeu loyal
+- Dans les parties contre des personnes, il est interdit d’utiliser un moteur d’échecs ou l’aide d’autrui, de perdre volontairement et de convenir du résultat à l’avance. En cas d’infraction, les résultats peuvent être annulés et le compte limité.
+# Ce qui est interdit
+- Les insultes, menaces, propos haineux, discriminations, violences et contenus sexuels ; la publicité et le spam ; le partage sans autorisation de la photo ou des données personnelles d’autrui ; le fait de se faire passer pour quelqu’un d’autre.
+- L’exploitation ou la mise en danger d’enfants n’est tolérée en aucun cas : ces comptes sont supprimés et signalés aux autorités.
+# Signalement et blocage
+- Vous pouvez signaler un joueur, une photo ou une publication, et bloquer un joueur. Un modérateur examine les signalements, retire les contenus contraires aux règles et, dans les cas graves, ferme le compte.
+# Vos publications et photos
+- Elles restent les vôtres ; vous autorisez leur affichage dans l’application. Ne publiez que ce que vous avez le droit de partager.
+# Académies et clubs
+- L’académie est dirigée par son professeur, le club par son propriétaire. Pour les élèves mineurs, le professeur doit avoir l’accord des parents. L’application n’est responsable ni du déroulement des cours ni des paiements effectués en dehors d’elle.
+# Leçons et application
+- Les composants open source de l’application sont diffusés sous leurs propres licences : {settings} › {licenses}.
+# Responsabilité
+- L’application est fournie telle quelle : des pannes, des interruptions et des pertes de données sont possibles. Ces conditions ne limitent pas les droits que la loi vous accorde.
+# Modifications
+- Si ces conditions changent, le nouveau texte et sa date sont affichés sur cette page.

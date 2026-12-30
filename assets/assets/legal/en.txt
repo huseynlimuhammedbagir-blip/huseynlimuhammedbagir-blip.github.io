@@ -1,0 +1,59 @@
+== privacy
+This page explains what data {app} collects, what it is used for and how to delete it. The app has no advertising and no tracking, and your data is not sold.
+# What we collect
+- Account: an account number given by the app. If you sign in, also your e-mail address; if you sign in with Google, also the name and the picture address from your Google account. Other players do not see these.
+- Profile: the name, country and photo that you enter yourself. If you enter your FIDE ID, also the ID, your name in FIDE and your title. The title is checked on your page on the FIDE website and against your rated games and shown to everyone; other players do not see the ID.
+- Play: your level, games, rating, leagues, awards, friends, club and simultaneous exhibitions.
+- Academy: your first and last name, groups, tasks, marks, attendance, participation in live lessons and the teacher’s notes.
+- Posts: your blog and club posts, likes and the reports you send.
+- Technical data: when you were last online and the delay of your connection. The server log also keeps your IP address for a limited time.
+# What stays on your device
+- Settings, lesson progress, games against the computer and analyses are stored only on your device. If Android backup is on, they may also be kept in your own Google account.
+# What it is used for
+- To let you play online, to show your profile and results, to run clubs and academies, and to protect players from abuse and unfair play.
+# Who can see it
+- Everyone: your name, country, photo, rating, league, awards, blog posts and games in progress. A photo is shown after a moderator has checked it.
+- Your friends and teachers: your game history.
+- The academy’s teachers: your marks and tasks. A parent who has received a code from the teacher sees only their own child’s results.
+# Other services
+- Supabase: the server that stores the data, and signing in to the account.
+- Google: signing in with Google and sending the sign-in code by e-mail.
+- Stockfish: when computer analysis is opened for the first time, the engine file is downloaded from tests.stockfishchess.org.
+- Kamil (if you turn it on): the microphone turns on when you press the button. After answering aloud, Kamil waits a few seconds for you to continue; if nothing is said, the microphone turns off. If “{speech}” is downloaded, your words are turned into text on the device itself and the audio is not sent anywhere. If not, the speech recognition service of your phone or browser does this (usually Google on Android, Apple on iPhone); the audio may be sent to that company’s servers. The app does not store the audio of what you say or send it to its own server. Answers are prepared on your device; your questions are not sent to a server. Answers in Azerbaijani are read by the app’s own voice, in other languages by your device’s speech service.
+- What Kamil remembers: your name, your questions and the answers and, if you turned on “{onlyMe}”, a 3-second sample of your voice taken from what you said. These are kept on your device; the app does not send them to a server. The name and the conversation may be included in your phone’s own backup (Google, iCloud); the voice sample is not. You can delete all of it on the {settings} › {kamil} page.
+- {helper} (if you turn it on): the microphone works as with Kamil, and commands are carried out on your device. If “{online}” is on, the audio of your phrase and chess words that help recognize it are sent through our server to Google’s speech recognition service. Our server stores neither the audio nor the text and only counts the daily duration of speech; Google processes them under its own policy. Your other questions, the last four questions and answers and the position on the open board are sent through our server to an AI service (Anthropic or OpenAI). Your voice, name and email address are not sent there. Our server stores only the daily number of questions, not the questions themselves; the AI service may keep them for the period set by its own policy. Do not include personal information in your questions. AI can make mistakes. If you turn on “Hey Rocky”, the microphone stays on while the app is on the screen and waits only for these words: the audio is checked on your device, is not stored and is not sent anywhere, and the microphone is off during games with people.
+- Live lessons: sound is sent only when you turn on the microphone yourself, and a screen only when the teacher shares it. The camera also works only when you turn it on yourself: the teacher’s camera is seen by all participants, a pupil’s camera only by the teacher. Sound and picture travel encrypted, directly between the participants’ devices, or through a relay server if a direct connection is not possible; they are not recorded or stored. Google and Cloudflare servers are used to set up the connection. These servers and the participants’ devices can see your IP address. Participants see each other’s names and, when the teacher shares the screen, everything on it, including notifications.
+- Links to news and YouTube open other sites, where the rules of those sites apply.
+- The servers of these services may be in other countries.
+# How long it is kept and how to delete it
+- Data is kept as long as you have an account. You can delete the account in the app at any time: {settings} › {account} › {delete}.
+- Your profile, e-mail, photo, rating, friends, posts and academy data are deleted at once. The games you played stay in your opponents’ history, but without your name. Deleted data may remain in the server’s backups and logs for a limited time.
+# Your rights
+- You can see and change your data in the app. To receive a copy of it, or to have it corrected or deleted, write to us.
+# Children
+- Children under 13 may use the app only with a parent’s permission. If a child’s data was entered without permission, write to us and we will delete it.
+# Security
+- Data is sent over an encrypted connection (HTTPS). The server checks who is allowed to see what.
+# Changes
+- When this policy changes, the new text and its date are shown on this page.
+== terms
+By creating a profile in {app} you accept these terms.
+# Account
+- Your name must not mislead or insult anyone. You are responsible for what is done with your account. Opening several accounts to raise a rating is not allowed.
+# Fair play
+- In games against people, you may not use a chess engine or another person’s help, lose on purpose or agree on the result in advance. If this rule is broken, results may be cancelled and the account restricted.
+# What is not allowed
+- Insults, threats, hatred, discrimination, violence and sexual content; advertising and spam; sharing someone else’s photo or personal data without permission; pretending to be someone else.
+- Exploiting or endangering children is never tolerated: such accounts are deleted and reported to the authorities.
+# Reporting and blocking
+- You can report a player, a photo or a post, and block a player. A moderator reviews reports, removes content that breaks the rules and, in serious cases, closes the account.
+# Your posts and photos
+- They remain yours; you allow them to be shown in the app. Post only what you have the right to share.
+# Academies and clubs
+- An academy is run by its teacher, a club by its owner. For pupils who are minors, the teacher must have a parent’s consent. The app is not responsible for how lessons are held or for payments made outside the app.
+# Lessons and the app
+- The open-source parts of the app are distributed under their own licences: {settings} › {licenses}.
+# Liability
+- The app is provided as is: faults, interruptions and loss of data are possible. These terms do not limit the rights the law gives you.
+# Changes
+- When these terms change, the new text and its date are shown on this page.

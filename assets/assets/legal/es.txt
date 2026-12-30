@@ -1,0 +1,59 @@
+== privacy
+Esta página explica qué datos recoge {app}, para qué se utilizan y cómo eliminarlos. La aplicación no tiene publicidad ni sistemas de seguimiento, y sus datos no se venden.
+# Qué datos se recogen
+- Cuenta: un número de cuenta que asigna la aplicación. Si inicia sesión, también su correo electrónico; si lo hace con Google, también el nombre y la dirección de la imagen de su cuenta de Google. Los demás jugadores no los ven.
+- Perfil: el nombre, el país y la foto que usted mismo indica. Si indica su ID de la FIDE, también el ID, su nombre en la FIDE y su título. El título se comprueba en su página del sitio de la FIDE y con sus partidas por puntos y lo ven todos; los demás jugadores no ven el ID.
+- Juego: su nivel, partidas, puntuación, ligas, premios, amigos, club y simultáneas.
+- Academia: su nombre y apellido, grupos, tareas, notas, asistencia, participación en las clases en directo y observaciones del profesor.
+- Publicaciones: sus textos en el blog y en el club, los «me gusta» y las denuncias que envía.
+- Datos técnicos: cuándo estuvo en línea por última vez y el retardo de su conexión. El registro del servidor también guarda su dirección IP durante un tiempo limitado.
+# Qué se queda en su dispositivo
+- Los ajustes, el progreso en las lecciones, las partidas contra el ordenador y los análisis se guardan solo en su dispositivo. Si la copia de seguridad de Android está activada, también pueden guardarse en su propia cuenta de Google.
+# Para qué se utilizan
+- Para que pueda jugar en línea, para mostrar su perfil y sus resultados, para que funcionen los clubes y las academias, y para proteger a los jugadores de los insultos y del juego desleal.
+# Quién puede verlos
+- Todos: su nombre, país, foto, puntuación, liga, premios, textos del blog y partidas en curso. La foto se muestra después de que un moderador la revise.
+- Sus amigos y profesores: su historial de partidas.
+- Los profesores de la academia: sus notas y tareas. El padre o la madre que ha recibido un código del profesor ve solo los resultados de su hijo.
+# Otros servicios
+- Supabase: el servidor donde se guardan los datos y el inicio de sesión.
+- Google: el inicio de sesión con Google y el envío del código de acceso por correo.
+- Stockfish: al abrir por primera vez el análisis por ordenador, el archivo del motor se descarga de tests.stockfishchess.org.
+- Kamil (si usted lo activa): el micrófono se activa al pulsar el botón. Tras responder en voz alta, Kamil espera unos segundos a que usted continúe; si no se dice nada, el micrófono se apaga. Si ha descargado «{speech}», la voz se convierte en texto en el propio dispositivo y el audio no se envía a ninguna parte. Si no, lo hace el servicio de reconocimiento de voz de su teléfono o navegador (normalmente Google en Android y Apple en iPhone); el audio puede enviarse a los servidores de esa empresa. La aplicación no guarda el audio de lo que dice ni lo envía a su propio servidor. Las respuestas se preparan en su dispositivo; sus preguntas no se envían a ningún servidor. Las respuestas en azerbaiyano las lee la voz propia de la aplicación; en los demás idiomas, el servicio de voz de su dispositivo.
+- Lo que recuerda Kamil: su nombre, sus preguntas y las respuestas y, si ha activado «{onlyMe}», una muestra de 3 segundos de su voz tomada de lo que ha dicho. Todo se guarda en su dispositivo; la aplicación no lo envía a ningún servidor. El nombre y la conversación pueden incluirse en la copia de seguridad de su teléfono (Google, iCloud); la muestra de voz, no. Puede eliminarlo todo en {settings} › {kamil}.
+- {helper} (si lo activa): el micrófono funciona como con Kamil y las órdenes se ejecutan en su dispositivo. Si «{online}» está activado, el audio de su frase y las palabras de ajedrez que ayudan a reconocerla se envían a través de nuestro servidor al servicio de reconocimiento de voz de Google. Nuestro servidor no guarda ni el audio ni el texto y solo cuenta la duración diaria del habla; Google los trata según sus propias normas. Las demás preguntas, las cuatro últimas preguntas y respuestas y la posición del tablero abierto se envían a través de nuestro servidor a un servicio de IA (Anthropic u OpenAI). Su voz, su nombre y su correo electrónico no se envían allí. Nuestro servidor guarda solo el número diario de preguntas, no las preguntas; el servicio de IA puede conservarlas durante el plazo que establezcan sus normas. No incluya datos personales en sus preguntas. La IA puede equivocarse. Si activa «Hey Rocky», el micrófono funciona mientras la aplicación está en pantalla y espera solo estas palabras: el audio se comprueba en su dispositivo, no se guarda ni se envía a ninguna parte, y durante las partidas con personas el micrófono está apagado.
+- Clases en directo: el sonido se transmite solo cuando usted activa el micrófono, y la pantalla solo cuando el profesor la comparte. La cámara también funciona solo cuando usted la activa: la del profesor la ven todos los participantes; la del alumno, solo el profesor. El sonido y la imagen viajan cifrados directamente entre los dispositivos de los participantes o, si no es posible la conexión directa, a través de un servidor de retransmisión; no se graban ni se guardan. Para establecer la conexión se utilizan servidores de Google y Cloudflare. Estos servidores y los dispositivos de los participantes pueden ver su dirección IP. Los participantes ven los nombres de los demás y, cuando el profesor comparte la pantalla, todo lo que aparece en ella, incluidas las notificaciones.
+- Los enlaces a noticias y a YouTube abren otros sitios, donde se aplican las normas de esos sitios.
+- Los servidores de estos servicios pueden estar en otros países.
+# Conservación y eliminación
+- Los datos se conservan mientras tenga una cuenta. Puede eliminarla en la aplicación en cualquier momento: {settings} › {account} › {delete}.
+- El perfil, el correo, la foto, la puntuación, los amigos, los textos y los datos de la academia se eliminan de inmediato. Las partidas jugadas permanecen en el historial de sus rivales, pero sin su nombre. Los datos eliminados pueden permanecer un tiempo limitado en las copias de seguridad y en el registro del servidor.
+# Sus derechos
+- Puede ver y cambiar sus datos en la aplicación. Para recibir una copia, corregirlos o eliminarlos, escríbanos.
+# Menores
+- Los menores de 13 años solo pueden usar la aplicación con permiso de sus padres. Si se han introducido datos de un menor sin permiso, escríbanos y los eliminaremos.
+# Seguridad
+- Los datos se envían por una conexión cifrada (HTTPS). El servidor comprueba quién puede ver cada cosa.
+# Cambios
+- Cuando esta política cambie, el nuevo texto y su fecha se mostrarán en esta página.
+== terms
+Al crear un perfil en {app}, usted acepta estas condiciones.
+# Cuenta
+- Su nombre no debe engañar ni ofender a nadie. Usted es responsable de lo que se haga con su cuenta. No está permitido abrir varias cuentas para subir la puntuación.
+# Juego limpio
+- En las partidas contra personas no se puede usar un motor de ajedrez ni la ayuda de otra persona, perder a propósito ni acordar el resultado de antemano. Si se incumple, los resultados pueden anularse y la cuenta puede limitarse.
+# Qué está prohibido
+- Insultos, amenazas, odio, discriminación, violencia y contenido sexual; publicidad y spam; compartir sin permiso la foto o los datos personales de otra persona; hacerse pasar por otra persona.
+- La explotación de menores y todo lo que los ponga en peligro no se tolera en ningún caso: esas cuentas se eliminan y se informa a las autoridades.
+# Denuncias y bloqueo
+- Puede denunciar a un jugador, una foto o un texto, y bloquear a un jugador. Un moderador revisa las denuncias, retira el contenido que incumple las normas y, en casos graves, cierra la cuenta.
+# Sus textos y fotos
+- Siguen siendo suyos; usted permite que se muestren en la aplicación. Publique solo lo que tenga derecho a compartir.
+# Academias y clubes
+- La academia la dirige su profesor, y el club, su propietario. En el caso de alumnos menores de edad, el profesor debe tener el consentimiento de los padres. La aplicación no responde de cómo se imparten las clases ni de los pagos hechos fuera de ella.
+# Lecciones y aplicación
+- Las partes de código abierto de la aplicación se distribuyen con sus propias licencias: {settings} › {licenses}.
+# Responsabilidad
+- La aplicación se ofrece tal cual: puede haber fallos, interrupciones y pérdida de datos. Estas condiciones no limitan los derechos que le concede la ley.
+# Cambios
+- Cuando estas condiciones cambien, el nuevo texto y su fecha se mostrarán en esta página.

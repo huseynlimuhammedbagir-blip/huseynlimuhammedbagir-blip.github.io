@@ -1,0 +1,59 @@
+== privacy
+Bu səhifədə {app} proqramının hansı məlumatları topladığı, onlardan nə üçün istifadə etdiyi və onları necə silmək olduğu izah edilir. Proqramda reklam və izləmə sistemi yoxdur, məlumatlarınız satılmır.
+# Hansı məlumatlar toplanır
+- Hesab: proqramın verdiyi hesab nömrəsi. Daxil olsanız, e-poçt ünvanınız; Google ilə daxil olsanız, Google hesabınızdakı ad və şəklin ünvanı da. Bunları başqa oyunçular görmür.
+- Profil: özünüzün yazdığınız ad, ölkə və foto. FIDE nömrənizi yazsanız, nömrə, FIDE-dəki adınız və titulunuz da saxlanılır. Titul FIDE saytındakı səhifənizlə və reytinqli oyunlarınızla yoxlanılır və hamıya görünür, nömrəni başqa oyunçular görmür.
+- Oyun: səviyyəniz, oyunlarınız, reytinqiniz, liqalarınız, mükafatlarınız, dostlarınız, klubunuz və seanslarınız.
+- Akademiya: ad və soyadınız, qruplarınız, tapşırıqlarınız, qiymətləriniz, davamiyyətiniz, canlı dərslərdə iştirakınız və müəllimin qeydləri.
+- Yazılar: bloq və klub yazılarınız, bəyənmələriniz və göndərdiyiniz şikayətlər.
+- Texniki məlumat: sonuncu dəfə nə vaxt onlayn olduğunuz və bağlantının gecikməsi. Serverin jurnalında IP ünvanınız da müvəqqəti saxlanılır.
+# Cihazınızda qalanlar
+- Ayarlar, dərslərdə irəliləyiş, kompüterlə oyunlar və analizlər yalnız cihazınızda saxlanılır. Android-in ehtiyat nüsxəsi açıqdırsa, onlar sizin Google hesabınızda da saxlanıla bilər.
+# Nə üçün istifadə olunur
+- Onlayn oynamağınız, profil və nəticələrinizin göstərilməsi, klub və akademiyaların işləməsi, oyunçuların təhqirdən və haqsız oyundan qorunması üçün.
+# Kimlər görür
+- Hamı: adınız, ölkəniz, fotonuz, reytinqiniz, liqanız, mükafatlarınız, bloq yazılarınız və davam edən oyunlarınız. Foto moderator yoxladıqdan sonra görünür.
+- Dostlarınız və müəllimləriniz: oyun tarixçəniz.
+- Akademiyanın müəllimləri: qiymətləriniz və tapşırıqlarınız. Müəllimin kod verdiyi valideyn yalnız öz övladının nəticələrini görür.
+# Başqa xidmətlər
+- Supabase: məlumatların saxlandığı server və hesaba giriş.
+- Google: Google ilə giriş və giriş kodunun e-poçtla göndərilməsi.
+- Stockfish: kompüter analizi ilk dəfə açılanda mühərrikin faylı tests.stockfishchess.org saytından yüklənir.
+- Kamil (özünüz yandırsanız): mikrofon düyməyə basanda açılır. Kamil səslə cavab verdikdən sonra söhbətin davamını bir neçə saniyə gözləyir; heç nə deyilməsə, mikrofon bağlanır. «{speech}» yüklənibsə, deyilənlər cihazınızın özündə yazıya çevrilir və səs heç yerə göndərilmir. Yüklənməyibsə, bunu telefonunuzun və ya brauzerinizin nitq tanıma xidməti edir (Android-də adətən Google, iPhone-da Apple); səs həmin şirkətin serverinə göndərilə bilər. Proqram dediklərinizin səsini saxlamır və öz serverinə göndərmir. Cavablar cihazınızda hazırlanır, suallarınız serverə göndərilmir. Cavabları Azərbaycan dilində proqramın öz səsi, başqa dillərdə cihazınızın səs xidməti oxuyur.
+- Kamilin yadda saxladıqları: adınız, sual və cavablarınız, «{onlyMe}» açarını yandırmısınızsa, danışdığınız cümlələrdən götürülən 3 saniyəlik səs nümunəsi. Bunlar cihazınızda saxlanılır, proqram onları serverə göndərmir. Ad və söhbət telefonunuzun öz ehtiyat nüsxəsinə (Google, iCloud) düşə bilər, səs nümunəsi düşmür. Hamısını {settings} › {kamil} səhifəsində silmək olar.
+- {helper} (özünüz yandırsanız): mikrofon Kamildəki kimi işləyir, əmrləri cihazınızın özü yerinə yetirir. «{online}» açıqdırsa, dediyiniz cümlənin səsi və onu tanımağa kömək edən şahmat sözləri serverimiz vasitəsilə Google-un nitq tanıma xidmətinə göndərilir. Serverimiz nə səsi, nə də yazını saxlayır, yalnız danışığın gündəlik müddətini sayır; Google onları öz qaydalarına uyğun emal edir. Başqa suallarınız, son dörd sual-cavab və açıq lövhədəki vəziyyət serverimiz vasitəsilə AI xidmətinə (Anthropic və ya OpenAI) göndərilir. Səsiniz, adınız və e-poçt ünvanınız oraya göndərilmir. Serverimiz sualların özünü yox, yalnız gündəlik sayını saxlayır; AI xidməti onları öz qaydalarına uyğun müddət saxlaya bilər. Suallarınızda şəxsi məlumat yazmayın. AI səhv edə bilər. «Hey Rocky» açarını yandırsanız, proqram ekranda olduğu müddətdə mikrofon işləyir və yalnız bu sözləri gözləyir: səs cihazınızın özündə yoxlanılır, saxlanılmır və heç yerə göndərilmir, insanla oyunda isə mikrofon bağlanır.
+- Canlı dərslər: mikrofon yalnız özünüz açanda, ekran yalnız müəllim onu göstərəndə ötürülür. Kamera da yalnız özünüz açanda işləyir: müəllimin kamerasını dərsin bütün iştirakçıları, şagirdin kamerasını isə yalnız müəllim görür. Səs və görüntü şifrələnmiş halda birbaşa iştirakçıların cihazları arasında gedir, birbaşa qoşulmaq mümkün olmasa, ötürücü serverdən keçir; yazılmır və saxlanılmır. Qoşulma üçün Google və Cloudflare serverlərindən istifadə olunur. Bu serverlər və iştirakçıların cihazları IP ünvanınızı görə bilər. Dərsin iştirakçıları bir-birinin adını, müəllim ekranını göstərəndə isə orada görünən hər şeyi, o cümlədən bildirişləri görür.
+- Xəbərlərin və YouTube-un keçidləri başqa saytları açır; orada həmin saytların qaydaları keçərlidir.
+- Bu xidmətlərin serverləri başqa ölkələrdə ola bilər.
+# Saxlanma müddəti və silinmə
+- Məlumatlar hesabınız olduğu müddətdə saxlanılır. Hesabı istənilən vaxt proqramda silə bilərsiniz: {settings} › {account} › {delete}.
+- Profil, e-poçt, foto, reytinq, dostlar, yazılar və akademiyadakı məlumatlar dərhal silinir. Oynadığınız oyunlar rəqiblərinizin tarixçəsində qalır, amma orada adınız göstərilmir. Serverin ehtiyat nüsxələrində və jurnalında silinmiş məlumatlar məhdud müddət ərzində qala bilər.
+# Hüquqlarınız
+- Məlumatlarınızı proqramda görə və dəyişdirə bilərsiniz. Onların surətini almaq, düzəltdirmək və ya sildirmək üçün bizə yazın.
+# Uşaqlar
+- 13 yaşı tamam olmamış uşaqlar proqramdan yalnız valideynin icazəsi ilə istifadə edə bilər. Uşağın məlumatları icazəsiz daxil edilibsə, bizə yazın, siləcəyik.
+# Təhlükəsizlik
+- Məlumatlar şifrələnmiş bağlantı (HTTPS) ilə göndərilir. Kimin nəyi görə biləcəyi serverdə yoxlanılır.
+# Dəyişikliklər
+- Siyasət dəyişəndə yeni mətn və onun tarixi bu səhifədə göstərilir.
+== terms
+{app} proqramında profil yaratmaqla bu qaydaları qəbul edirsiniz.
+# Hesab
+- Adınız başqasını yanıltmamalı və təhqir etməməlidir. Hesabınızla edilənlərə görə siz cavabdehsiniz. Reytinqi artırmaq üçün bir neçə hesab açmaq olmaz.
+# Dürüst oyun
+- İnsanlarla oyunda şahmat mühərrikindən və ya başqasının köməyindən istifadə etmək, qəsdən uduzmaq və nəticəni əvvəlcədən razılaşdırmaq olmaz. Qayda pozulanda nəticələr ləğv edilə və hesab məhdudlaşdırıla bilər.
+# Nələr qadağandır
+- Təhqir, hədə, nifrət, ayrı-seçkilik, zorakılıq və cinsi məzmun; reklam və spam; başqasının fotosunu və şəxsi məlumatını icazəsiz paylaşmaq; özünü başqası kimi təqdim etmək.
+- Uşaqların istismarına və təhlükəyə atılmasına heç bir halda dözülmür: belə hesablar silinir və səlahiyyətli orqanlara məlumat verilir.
+# Şikayət və bloklama
+- Oyunçudan, fotodan və ya yazıdan şikayət edə, oyunçunu bloklaya bilərsiniz. Moderator şikayətləri yoxlayır, qaydalara zidd məzmunu silir və ağır hallarda hesabı bağlayır.
+# Yazı və fotolarınız
+- Onlar sizin olaraq qalır; siz onların proqramda göstərilməsinə icazə verirsiniz. Yalnız paylaşmağa haqqınız olan məzmunu yerləşdirin.
+# Akademiyalar və klublar
+- Akademiyanı müəllim, klubu onun rəhbəri idarə edir. Yetkinlik yaşına çatmamış şagirdlər üçün valideynin razılığını müəllim almalıdır. Dərslərin keçirilməsinə və proqramdan kənar ödənişlərə proqram cavabdeh deyil.
+# Dərslər və proqram
+- Proqramın açıq kodlu hissələri öz lisenziyaları ilə yayılır: {settings} › {licenses}.
+# Məsuliyyət
+- Proqram olduğu kimi təqdim olunur: nasazlıq, fasilə və məlumat itkisi mümkündür. Bu qaydalar qanunun sizə verdiyi hüquqları məhdudlaşdırmır.
+# Dəyişikliklər
+- Qaydalar dəyişəndə yeni mətn və onun tarixi bu səhifədə göstərilir.

@@ -1,0 +1,59 @@
+== privacy
+Diese Seite erklärt, welche Daten {app} erhebt, wofür sie verwendet werden und wie Sie sie löschen. Die App enthält keine Werbung und kein Tracking, und Ihre Daten werden nicht verkauft.
+# Welche Daten erhoben werden
+- Konto: eine Kontonummer, die die App vergibt. Wenn Sie sich anmelden, auch Ihre E-Mail-Adresse; bei der Anmeldung mit Google auch der Name und die Bildadresse aus Ihrem Google-Konto. Andere Spieler sehen diese Daten nicht.
+- Profil: Name, Land und Foto, die Sie selbst angeben. Wenn Sie Ihre FIDE-ID angeben, auch die ID, Ihr Name bei der FIDE und Ihr Titel. Der Titel wird auf Ihrer Seite der FIDE-Website und anhand Ihrer gewerteten Partien geprüft und ist für alle sichtbar; die ID sehen andere Spieler nicht.
+- Spiel: Ihre Spielstärke, Ihre Partien, Wertung, Ligen, Auszeichnungen, Freunde, Ihr Klub und Ihre Simultanvorstellungen.
+- Akademie: Ihr Vor- und Nachname, Gruppen, Aufgaben, Noten, Anwesenheit, Teilnahme am Live-Unterricht und Anmerkungen des Lehrers.
+- Beiträge: Ihre Beiträge im Blog und im Klub, „Gefällt mir“-Angaben und gesendete Meldungen.
+- Technische Daten: wann Sie zuletzt online waren und die Verzögerung Ihrer Verbindung. Im Serverprotokoll wird für begrenzte Zeit auch Ihre IP-Adresse gespeichert.
+# Was auf Ihrem Gerät bleibt
+- Einstellungen, Lernfortschritt, Partien gegen den Computer und Analysen werden nur auf Ihrem Gerät gespeichert. Ist die Android-Sicherung eingeschaltet, können sie auch in Ihrem eigenen Google-Konto liegen.
+# Wofür die Daten verwendet werden
+- Damit Sie online spielen können, um Ihr Profil und Ihre Ergebnisse anzuzeigen, für den Betrieb von Klubs und Akademien und zum Schutz der Spieler vor Beleidigungen und unfairem Spiel.
+# Wer die Daten sieht
+- Alle: Ihr Name, Land, Foto, Ihre Wertung, Liga, Auszeichnungen, Blogbeiträge und laufenden Partien. Ein Foto erscheint erst, nachdem ein Moderator es geprüft hat.
+- Ihre Freunde und Lehrer: Ihr Partieverlauf.
+- Die Lehrer der Akademie: Ihre Noten und Aufgaben. Ein Elternteil, das vom Lehrer einen Code erhalten hat, sieht nur die Ergebnisse des eigenen Kindes.
+# Andere Dienste
+- Supabase: der Server, auf dem die Daten liegen, und die Anmeldung.
+- Google: die Anmeldung mit Google und der Versand des Anmeldecodes per E-Mail.
+- Stockfish: Beim ersten Öffnen der Computeranalyse wird die Datei der Engine von tests.stockfishchess.org geladen.
+- Kamil (wenn Sie ihn einschalten): Das Mikrofon wird durch Tippen auf die Taste eingeschaltet. Nach einer gesprochenen Antwort wartet Kamil einige Sekunden, ob Sie weitersprechen; wird nichts gesagt, schaltet sich das Mikrofon aus. Ist „{speech}“ heruntergeladen, wird das Gesagte auf dem Gerät selbst in Text umgewandelt und der Ton nirgendwohin gesendet. Andernfalls übernimmt das die Spracherkennung Ihres Telefons oder Browsers (auf Android meist Google, auf dem iPhone Apple); der Ton kann dabei an die Server dieses Unternehmens gesendet werden. Die App speichert den Ton des Gesagten nicht und sendet ihn nicht an den eigenen Server. Die Antworten entstehen auf Ihrem Gerät; Ihre Fragen werden nicht an einen Server gesendet. Antworten auf Aserbaidschanisch liest die eigene Stimme der App vor, in anderen Sprachen der Sprachdienst Ihres Geräts.
+- Was Kamil sich merkt: Ihren Namen, Ihre Fragen und die Antworten und, wenn Sie „{onlyMe}“ eingeschaltet haben, eine 3 Sekunden lange Probe Ihrer Stimme aus dem, was Sie gesagt haben. Das alles bleibt auf Ihrem Gerät; die App sendet es nicht an einen Server. Name und Gespräch können in der Sicherung Ihres Telefons (Google, iCloud) enthalten sein, die Stimmprobe nicht. Alles lässt sich unter {settings} › {kamil} löschen.
+- {helper} (wenn Sie ihn einschalten): Das Mikrofon funktioniert wie bei Kamil, Befehle werden auf Ihrem Gerät ausgeführt. Ist „{online}“ eingeschaltet, werden der Ton Ihres Satzes und Schachwörter, die beim Erkennen helfen, über unseren Server an den Spracherkennungsdienst von Google gesendet. Unser Server speichert weder den Ton noch den Text und zählt nur die tägliche Sprechdauer; Google verarbeitet sie nach eigenen Regeln. Ihre übrigen Fragen, die letzten vier Fragen und Antworten und die Stellung auf dem geöffneten Brett werden über unseren Server an einen KI-Dienst (Anthropic oder OpenAI) gesendet. Ihre Stimme, Ihr Name und Ihre E-Mail-Adresse werden nicht dorthin gesendet. Unser Server speichert nur die tägliche Anzahl der Fragen, nicht die Fragen selbst; der KI-Dienst kann sie so lange aufbewahren, wie es seine Richtlinien vorsehen. Geben Sie in Ihren Fragen keine persönlichen Daten an. KI kann Fehler machen. Wenn Sie „Hey Rocky“ einschalten, bleibt das Mikrofon an, solange die App auf dem Bildschirm ist, und wartet nur auf diese Worte: Der Ton wird auf Ihrem Gerät geprüft, nicht gespeichert und nirgendwohin gesendet; bei Partien gegen Menschen ist das Mikrofon aus.
+- Live-Unterricht: Ton wird nur übertragen, wenn Sie das Mikrofon selbst einschalten, ein Bildschirm nur, wenn der Lehrer ihn teilt. Auch die Kamera arbeitet nur, wenn Sie sie selbst einschalten: Die Kamera des Lehrers sehen alle Teilnehmer, die eines Schülers nur der Lehrer. Ton und Bild gehen verschlüsselt direkt zwischen den Geräten der Teilnehmer oder, wenn keine direkte Verbindung möglich ist, über einen Relay-Server; sie werden weder aufgezeichnet noch gespeichert. Für den Verbindungsaufbau werden Server von Google und Cloudflare genutzt. Diese Server und die Geräte der Teilnehmer können Ihre IP-Adresse sehen. Die Teilnehmer sehen gegenseitig ihre Namen und, wenn der Lehrer seinen Bildschirm teilt, alles, was darauf erscheint, auch Benachrichtigungen.
+- Links zu Nachrichten und YouTube öffnen andere Seiten; dort gelten deren Regeln.
+- Die Server dieser Dienste können sich in anderen Ländern befinden.
+# Speicherdauer und Löschung
+- Die Daten werden gespeichert, solange Sie ein Konto haben. Sie können es jederzeit in der App löschen: {settings} › {account} › {delete}.
+- Profil, E-Mail, Foto, Wertung, Freunde, Beiträge und Akademiedaten werden sofort gelöscht. Ihre gespielten Partien bleiben im Verlauf Ihrer Gegner, aber ohne Ihren Namen. In Sicherungen und Protokollen des Servers können gelöschte Daten für begrenzte Zeit verbleiben.
+# Ihre Rechte
+- Sie können Ihre Daten in der App ansehen und ändern. Wenn Sie eine Kopie erhalten, Daten berichtigen oder löschen lassen möchten, schreiben Sie uns.
+# Kinder
+- Kinder unter 13 Jahren dürfen die App nur mit Erlaubnis der Eltern nutzen. Wurden Daten eines Kindes ohne Erlaubnis eingegeben, schreiben Sie uns; wir löschen sie.
+# Sicherheit
+- Die Daten werden verschlüsselt übertragen (HTTPS). Wer was sehen darf, prüft der Server.
+# Änderungen
+- Wenn sich diese Erklärung ändert, stehen der neue Text und sein Datum auf dieser Seite.
+== terms
+Mit dem Anlegen eines Profils in {app} nehmen Sie diese Bedingungen an.
+# Konto
+- Ihr Name darf niemanden täuschen oder beleidigen. Sie sind dafür verantwortlich, was mit Ihrem Konto geschieht. Mehrere Konten zu eröffnen, um die Wertung zu erhöhen, ist nicht erlaubt.
+# Faires Spiel
+- In Partien gegen Menschen dürfen Sie keine Schachengine und keine fremde Hilfe benutzen, nicht absichtlich verlieren und das Ergebnis nicht vorher absprechen. Bei Verstößen können Ergebnisse gestrichen und das Konto eingeschränkt werden.
+# Was verboten ist
+- Beleidigungen, Drohungen, Hass, Diskriminierung, Gewalt und sexuelle Inhalte; Werbung und Spam; das Teilen fremder Fotos oder persönlicher Daten ohne Erlaubnis; sich als jemand anderes auszugeben.
+- Die Ausbeutung oder Gefährdung von Kindern wird in keinem Fall geduldet: Solche Konten werden gelöscht und den Behörden gemeldet.
+# Melden und Blockieren
+- Sie können einen Spieler, ein Foto oder einen Beitrag melden und einen Spieler blockieren. Ein Moderator prüft die Meldungen, entfernt regelwidrige Inhalte und schließt in schweren Fällen das Konto.
+# Ihre Beiträge und Fotos
+- Sie bleiben Ihr Eigentum; Sie erlauben, dass sie in der App gezeigt werden. Veröffentlichen Sie nur, was Sie teilen dürfen.
+# Akademien und Klubs
+- Eine Akademie wird von ihrem Lehrer geführt, ein Klub von seinem Inhaber. Bei minderjährigen Schülern muss der Lehrer die Einwilligung der Eltern haben. Für die Durchführung des Unterrichts und für Zahlungen außerhalb der App ist die App nicht verantwortlich.
+# Lektionen und App
+- Die quelloffenen Teile der App werden unter ihren eigenen Lizenzen verbreitet: {settings} › {licenses}.
+# Haftung
+- Die App wird so bereitgestellt, wie sie ist: Fehler, Unterbrechungen und Datenverlust sind möglich. Diese Bedingungen schränken Ihre gesetzlichen Rechte nicht ein.
+# Änderungen
+- Wenn sich diese Bedingungen ändern, stehen der neue Text und sein Datum auf dieser Seite.

@@ -1,0 +1,59 @@
+== privacy
+Bu sayfada {app} uygulamasının hangi verileri topladığı, bunları ne için kullandığı ve nasıl silebileceğiniz açıklanır. Uygulamada reklam ve izleme sistemi yoktur, verileriniz satılmaz.
+# Hangi veriler toplanır
+- Hesap: uygulamanın verdiği hesap numarası. Oturum açarsanız e-posta adresiniz; Google ile açarsanız Google hesabınızdaki ad ve resim adresi de. Bunları diğer oyuncular görmez.
+- Profil: kendi yazdığınız ad, ülke ve fotoğraf. FIDE numaranızı yazarsanız numaranız, FIDE’deki adınız ve unvanınız da saklanır. Unvan FIDE sitesindeki sayfanızdan ve puanlı oyunlarınızla kontrol edilir ve herkese görünür; numarayı diğer oyuncular görmez.
+- Oyun: seviyeniz, oyunlarınız, puanınız, ligleriniz, ödülleriniz, arkadaşlarınız, kulübünüz ve simultaneleriniz.
+- Akademi: adınız ve soyadınız, gruplarınız, ödevleriniz, notlarınız, devam durumunuz, canlı derslere katılımınız ve öğretmenin notları.
+- Yazılar: blog ve kulüp yazılarınız, beğenileriniz ve gönderdiğiniz şikâyetler.
+- Teknik veriler: en son ne zaman çevrimiçi olduğunuz ve bağlantınızın gecikmesi. Sunucu kayıtlarında IP adresiniz de sınırlı bir süre saklanır.
+# Cihazınızda kalanlar
+- Ayarlar, derslerdeki ilerleme, bilgisayara karşı oyunlar ve analizler yalnızca cihazınızda saklanır. Android yedeklemesi açıksa kendi Google hesabınızda da saklanabilir.
+# Ne için kullanılır
+- Çevrimiçi oynamanız, profilinizin ve sonuçlarınızın gösterilmesi, kulüplerin ve akademilerin çalışması, oyuncuların hakaretten ve haksız oyundan korunması için.
+# Kimler görür
+- Herkes: adınız, ülkeniz, fotoğrafınız, puanınız, liginiz, ödülleriniz, blog yazılarınız ve devam eden oyunlarınız. Fotoğraf, moderatör kontrol ettikten sonra görünür.
+- Arkadaşlarınız ve öğretmenleriniz: oyun geçmişiniz.
+- Akademinin öğretmenleri: notlarınız ve ödevleriniz. Öğretmenden kod alan veli yalnızca kendi çocuğunun sonuçlarını görür.
+# Diğer hizmetler
+- Supabase: verilerin saklandığı sunucu ve hesaba giriş.
+- Google: Google ile giriş ve giriş kodunun e-postayla gönderilmesi.
+- Stockfish: bilgisayar analizi ilk kez açıldığında motorun dosyası tests.stockfishchess.org sitesinden indirilir.
+- Kamil (siz açarsanız): mikrofon düğmeye bastığınızda açılır. Kamil sesli cevap verdikten sonra sohbetin devamını birkaç saniye bekler; bir şey söylenmezse mikrofon kapanır. “{speech}” indirildiyse söyledikleriniz cihazınızda yazıya çevrilir ve ses hiçbir yere gönderilmez. İndirilmediyse bunu telefonunuzun veya tarayıcınızın konuşma tanıma hizmeti yapar (Android’de genellikle Google, iPhone’da Apple); ses o şirketin sunucularına gönderilebilir. Uygulama söylediklerinizin sesini saklamaz ve kendi sunucusuna göndermez. Cevaplar cihazınızda hazırlanır, sorularınız sunucuya gönderilmez. Cevapları Azerbaycan dilinde uygulamanın kendi sesi, diğer dillerde cihazınızın ses hizmeti okur.
+- Kamil’in hatırladıkları: adınız, sorularınız ve cevaplar, “{onlyMe}” seçeneğini açtıysanız söylediklerinizden alınan 3 saniyelik ses örneği. Bunlar cihazınızda saklanır; uygulama bunları sunucuya göndermez. Ad ve sohbet telefonunuzun kendi yedeğine (Google, iCloud) girebilir, ses örneği girmez. Hepsini {settings} › {kamil} sayfasında silebilirsiniz.
+- {helper} (siz açarsanız): mikrofon Kamil’deki gibi çalışır, komutları cihazınızın kendisi yerine getirir. “{online}” açıksa, söylediğiniz cümlenin sesi ve onu tanımaya yardımcı olan satranç sözcükleri sunucumuz üzerinden Google’ın konuşma tanıma hizmetine gönderilir. Sunucumuz ne sesi ne de metni saklar, yalnızca günlük konuşma süresini sayar; Google bunları kendi kurallarına göre işler. Diğer sorularınız, son dört soru ve cevap ile açık tahtadaki konum sunucumuz üzerinden bir yapay zekâ hizmetine (Anthropic veya OpenAI) gönderilir. Sesiniz, adınız ve e-posta adresiniz oraya gönderilmez. Sunucumuz soruların kendisini değil, yalnızca günlük sayısını saklar; yapay zekâ hizmeti bunları kendi kurallarına uygun süre boyunca saklayabilir. Sorularınıza kişisel bilgi yazmayın. Yapay zekâ hata yapabilir. “Hey Rocky” seçeneğini açarsanız, uygulama ekranda olduğu sürece mikrofon çalışır ve yalnızca bu sözleri bekler: ses cihazınızda denetlenir, saklanmaz ve hiçbir yere gönderilmez, insanlarla oyunda ise mikrofon kapanır.
+- Canlı dersler: ses yalnızca mikrofonu siz açtığınızda, ekran yalnızca öğretmen paylaştığında iletilir. Kamera da yalnızca siz açtığınızda çalışır: öğretmenin kamerasını dersin bütün katılımcıları, öğrencinin kamerasını ise yalnızca öğretmen görür. Ses ve görüntü şifreli olarak doğrudan katılımcıların cihazları arasında gider, doğrudan bağlantı mümkün değilse aktarma sunucusundan geçer; kaydedilmez ve saklanmaz. Bağlantı için Google ve Cloudflare sunucuları kullanılır. Bu sunucular ve katılımcıların cihazları IP adresinizi görebilir. Dersin katılımcıları birbirinin adını, öğretmen ekranını paylaştığında ise orada görünen her şeyi, bildirimler dahil, görür.
+- Haber ve YouTube bağlantıları başka siteleri açar; orada o sitelerin kuralları geçerlidir.
+- Bu hizmetlerin sunucuları başka ülkelerde olabilir.
+# Saklama süresi ve silme
+- Veriler hesabınız olduğu sürece saklanır. Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz: {settings} › {account} › {delete}.
+- Profil, e-posta, fotoğraf, puan, arkadaşlar, yazılar ve akademideki veriler hemen silinir. Oynadığınız oyunlar rakiplerinizin geçmişinde kalır, ama adınız gösterilmez. Silinen veriler sunucunun yedeklerinde ve kayıtlarında sınırlı bir süre kalabilir.
+# Haklarınız
+- Verilerinizi uygulamada görebilir ve değiştirebilirsiniz. Bir kopyasını almak, düzelttirmek veya sildirmek için bize yazın.
+# Çocuklar
+- 13 yaşından küçük çocuklar uygulamayı yalnızca velisinin izniyle kullanabilir. Bir çocuğun verileri izinsiz girildiyse bize yazın, sileriz.
+# Güvenlik
+- Veriler şifreli bağlantıyla (HTTPS) gönderilir. Kimin neyi görebileceğini sunucu denetler.
+# Değişiklikler
+- Politika değiştiğinde yeni metin ve tarihi bu sayfada gösterilir.
+== terms
+{app} uygulamasında profil oluşturarak bu koşulları kabul edersiniz.
+# Hesap
+- Adınız başkasını yanıltmamalı ve kimseye hakaret etmemelidir. Hesabınızla yapılanlardan siz sorumlusunuz. Puanı yükseltmek için birden çok hesap açılamaz.
+# Dürüst oyun
+- İnsanlarla oynarken satranç motorundan veya başkasının yardımından yararlanmak, bilerek kaybetmek ve sonucu önceden kararlaştırmak yasaktır. Kural çiğnenirse sonuçlar iptal edilebilir ve hesap kısıtlanabilir.
+# Neler yasaktır
+- Hakaret, tehdit, nefret, ayrımcılık, şiddet ve cinsel içerik; reklam ve spam; başkasının fotoğrafını veya kişisel verilerini izinsiz paylaşmak; kendini başkası gibi tanıtmak.
+- Çocukların istismarına ve tehlikeye atılmasına hiçbir durumda göz yumulmaz: böyle hesaplar silinir ve yetkili makamlara bildirilir.
+# Şikâyet ve engelleme
+- Bir oyuncuyu, fotoğrafı veya yazıyı şikâyet edebilir, oyuncuyu engelleyebilirsiniz. Moderatör şikâyetleri inceler, kurallara aykırı içeriği kaldırır ve ağır durumlarda hesabı kapatır.
+# Yazılarınız ve fotoğraflarınız
+- Bunlar sizin olmaya devam eder; uygulamada gösterilmesine izin verirsiniz. Yalnızca paylaşma hakkınız olan içeriği yayımlayın.
+# Akademiler ve kulüpler
+- Akademiyi öğretmeni, kulübü sahibi yönetir. Reşit olmayan öğrenciler için velinin onayını öğretmen almalıdır. Uygulama, derslerin yürütülmesinden ve uygulama dışındaki ödemelerden sorumlu değildir.
+# Dersler ve uygulama
+- Uygulamanın açık kaynaklı bölümleri kendi lisanslarıyla dağıtılır: {settings} › {licenses}.
+# Sorumluluk
+- Uygulama olduğu gibi sunulur: hata, kesinti ve veri kaybı olabilir. Bu koşullar yasanın size tanıdığı hakları sınırlamaz.
+# Değişiklikler
+- Koşullar değiştiğinde yeni metin ve tarihi bu sayfada gösterilir.

@@ -1,0 +1,59 @@
+== privacy
+Questa pagina spiega quali dati raccoglie {app}, a cosa servono e come eliminarli. L’app non contiene pubblicità né sistemi di tracciamento e i tuoi dati non vengono venduti.
+# Quali dati vengono raccolti
+- Account: un numero di account assegnato dall’app. Se accedi, anche il tuo indirizzo e-mail; se accedi con Google, anche il nome e l’indirizzo dell’immagine del tuo account Google. Gli altri giocatori non li vedono.
+- Profilo: il nome, il paese e la foto che inserisci tu. Se inserisci il tuo ID FIDE, anche l’ID, il tuo nome nella FIDE e il tuo titolo. Il titolo viene controllato nella tua pagina sul sito della FIDE e con le tue partite classificate ed è visibile a tutti; gli altri giocatori non vedono l’ID.
+- Gioco: il tuo livello, le tue partite, il punteggio, le leghe, i premi, gli amici, il club e le simultanee.
+- Accademia: nome e cognome, gruppi, compiti, voti, presenze, partecipazione alle lezioni dal vivo e note dell’insegnante.
+- Pubblicazioni: i tuoi testi nel blog e nel club, i «Mi piace» e le segnalazioni che invii.
+- Dati tecnici: quando sei stato online l’ultima volta e il ritardo della connessione. Il registro del server conserva per un tempo limitato anche il tuo indirizzo IP.
+# Cosa resta sul tuo dispositivo
+- Le impostazioni, i progressi nelle lezioni, le partite contro il computer e le analisi sono salvati solo sul tuo dispositivo. Se il backup di Android è attivo, possono trovarsi anche nel tuo account Google.
+# A cosa servono
+- A farti giocare online, a mostrare il tuo profilo e i tuoi risultati, a far funzionare club e accademie e a proteggere i giocatori da insulti e gioco scorretto.
+# Chi può vederli
+- Tutti: nome, paese, foto, punteggio, lega, premi, testi del blog e partite in corso. La foto appare dopo il controllo di un moderatore.
+- I tuoi amici e insegnanti: lo storico delle tue partite.
+- Gli insegnanti dell’accademia: i tuoi voti e compiti. Un genitore che ha ricevuto un codice dall’insegnante vede solo i risultati del proprio figlio.
+# Altri servizi
+- Supabase: il server in cui sono conservati i dati e l’accesso all’account.
+- Google: l’accesso con Google e l’invio del codice di accesso via e-mail.
+- Stockfish: alla prima apertura dell’analisi al computer, il file del motore viene scaricato da tests.stockfishchess.org.
+- Kamil (se lo attivi): il microfono si accende quando premi il pulsante. Dopo aver risposto a voce, Kamil aspetta qualche secondo che tu continui; se non dici nulla, il microfono si spegne. Se hai scaricato «{speech}», le parole vengono trasformate in testo sul dispositivo stesso e l’audio non viene inviato da nessuna parte. Altrimenti lo fa il servizio di riconoscimento vocale del telefono o del browser (di solito Google su Android, Apple su iPhone); l’audio può essere inviato ai server di quella società. L’app non conserva l’audio di ciò che dici e non lo invia al proprio server. Le risposte vengono preparate sul tuo dispositivo; le domande non vengono inviate a nessun server. Le risposte in azerbaigiano sono lette dalla voce dell’app, nelle altre lingue dal servizio vocale del tuo dispositivo.
+- Che cosa ricorda Kamil: il tuo nome, le tue domande e le risposte e, se hai attivato «{onlyMe}», un campione di 3 secondi della tua voce tratto da ciò che hai detto. Tutto resta sul tuo dispositivo; l’app non lo invia a nessun server. Il nome e la conversazione possono rientrare nel backup del telefono (Google, iCloud), il campione di voce no. Puoi eliminare tutto in {settings} › {kamil}.
+- {helper} (se lo attiva): il microfono funziona come con Kamil e i comandi vengono eseguiti sul suo dispositivo. Se «{online}» è attivo, l’audio della sua frase e le parole di scacchi che aiutano a riconoscerla vengono inviati tramite il nostro server al servizio di riconoscimento vocale di Google. Il nostro server non conserva né l’audio né il testo e conta solo la durata giornaliera del parlato; Google li tratta secondo le proprie regole. Le altre domande, le ultime quattro domande e risposte e la posizione sulla scacchiera aperta vengono inviate tramite il nostro server a un servizio di IA (Anthropic o OpenAI). La sua voce, il suo nome e il suo indirizzo e-mail non vengono inviati. Il nostro server conserva solo il numero giornaliero di domande, non le domande stesse; il servizio di IA può conservarle per il periodo previsto dalle proprie regole. Non inserisca dati personali nelle domande. L’IA può commettere errori. Se attiva «Hey Rocky», il microfono resta acceso mentre l’app è sullo schermo e attende solo queste parole: l’audio viene controllato sul suo dispositivo, non viene conservato né inviato, e durante le partite con persone il microfono è spento.
+- Lezioni dal vivo: l’audio viene trasmesso solo quando accendi tu il microfono, lo schermo solo quando l’insegnante lo condivide. Anche la fotocamera funziona solo quando la accendi tu: quella dell’insegnante è vista da tutti i partecipanti, quella di un allievo solo dall’insegnante. Audio e immagini viaggiano cifrati direttamente tra i dispositivi dei partecipanti o, se la connessione diretta non è possibile, tramite un server di inoltro; non vengono registrati né conservati. Per stabilire la connessione si usano server di Google e Cloudflare. Questi server e i dispositivi dei partecipanti possono vedere il tuo indirizzo IP. I partecipanti vedono i nomi degli altri e, quando l’insegnante condivide lo schermo, tutto ciò che vi appare, notifiche comprese.
+- I link alle notizie e a YouTube aprono altri siti, dove valgono le regole di quei siti.
+- I server di questi servizi possono trovarsi in altri paesi.
+# Conservazione ed eliminazione
+- I dati sono conservati finché hai un account. Puoi eliminarlo nell’app in qualsiasi momento: {settings} › {account} › {delete}.
+- Profilo, e-mail, foto, punteggio, amici, testi e dati dell’accademia vengono eliminati subito. Le partite giocate restano nello storico dei tuoi avversari, ma senza il tuo nome. I dati eliminati possono restare per un tempo limitato nelle copie di backup e nel registro del server.
+# I tuoi diritti
+- Puoi vedere e modificare i tuoi dati nell’app. Per riceverne una copia, farli correggere o eliminare, scrivici.
+# Minori
+- I bambini di età inferiore a 13 anni possono usare l’app solo con il permesso dei genitori. Se i dati di un bambino sono stati inseriti senza permesso, scrivici e li elimineremo.
+# Sicurezza
+- I dati vengono inviati tramite una connessione cifrata (HTTPS). Il server controlla chi può vedere cosa.
+# Modifiche
+- Quando questa informativa cambia, il nuovo testo e la data sono mostrati in questa pagina.
+== terms
+Creando un profilo in {app} accetti queste condizioni.
+# Account
+- Il tuo nome non deve ingannare né offendere nessuno. Sei responsabile di ciò che viene fatto con il tuo account. Non è consentito aprire più account per aumentare il punteggio.
+# Gioco corretto
+- Nelle partite contro altre persone non si può usare un motore scacchistico o l’aiuto di altri, perdere di proposito o concordare prima il risultato. In caso di violazione i risultati possono essere annullati e l’account limitato.
+# Cosa è vietato
+- Insulti, minacce, odio, discriminazione, violenza e contenuti sessuali; pubblicità e spam; condividere senza permesso la foto o i dati personali di altri; fingersi un’altra persona.
+- Lo sfruttamento dei minori e tutto ciò che li mette in pericolo non è mai tollerato: questi account vengono eliminati e segnalati alle autorità.
+# Segnalazioni e blocco
+- Puoi segnalare un giocatore, una foto o un testo e bloccare un giocatore. Un moderatore esamina le segnalazioni, rimuove i contenuti contrari alle regole e, nei casi gravi, chiude l’account.
+# I tuoi testi e le tue foto
+- Restano tuoi; consenti che siano mostrati nell’app. Pubblica solo ciò che hai il diritto di condividere.
+# Accademie e club
+- L’accademia è gestita dal suo insegnante, il club dal suo proprietario. Per gli allievi minorenni l’insegnante deve avere il consenso dei genitori. L’app non è responsabile dello svolgimento delle lezioni né dei pagamenti effettuati al di fuori di essa.
+# Lezioni e app
+- Le parti open source dell’app sono distribuite con le rispettive licenze: {settings} › {licenses}.
+# Responsabilità
+- L’app è fornita così com’è: sono possibili guasti, interruzioni e perdite di dati. Queste condizioni non limitano i diritti che la legge ti riconosce.
+# Modifiche
+- Quando queste condizioni cambiano, il nuovo testo e la data sono mostrati in questa pagina.

@@ -1,0 +1,59 @@
+== privacy
+Bu sahifada {app} ilovasi qanday ma’lumotlarni to‘plashi, ulardan nima uchun foydalanishi va ularni qanday o‘chirish mumkinligi tushuntiriladi. Ilovada reklama va kuzatuv tizimi yo‘q, ma’lumotlaringiz sotilmaydi.
+# Qanday ma’lumotlar to‘planadi
+- Hisob: ilova beradigan hisob raqami. Hisobga kirsangiz, elektron pochta manzilingiz; Google orqali kirsangiz, Google hisobingizdagi ism va rasm manzili ham. Buni boshqa o‘yinchilar ko‘rmaydi.
+- Profil: o‘zingiz kiritgan ism, mamlakat va foto. FIDE raqamingizni yozsangiz, raqam, FIDEdagi ismingiz va unvoningiz ham saqlanadi. Unvon FIDE saytidagi sahifangiz va reytingli o‘yinlaringiz bilan tekshiriladi va hammaga ko‘rinadi, raqamni boshqa o‘yinchilar ko‘rmaydi.
+- O‘yin: darajangiz, partiyalaringiz, reytingingiz, ligalaringiz, mukofotlaringiz, do‘stlaringiz, klubingiz va seanslaringiz.
+- Akademiya: ism va familiyangiz, guruhlaringiz, topshiriqlaringiz, baholaringiz, davomatingiz, jonli darslardagi ishtirokingiz va o‘qituvchining qaydlari.
+- Yozuvlar: blog va klubdagi yozuvlaringiz, yoqtirishlaringiz va yuborgan shikoyatlaringiz.
+- Texnik ma’lumotlar: oxirgi marta qachon onlayn bo‘lganingiz va ulanishning kechikishi. Server jurnalida IP manzilingiz ham vaqtincha saqlanadi.
+# Qurilmangizda qoladigan ma’lumotlar
+- Sozlamalar, darslardagi natijalar, kompyuter bilan o‘yinlar va tahlillar faqat qurilmangizda saqlanadi. Android zaxira nusxasi yoqilgan bo‘lsa, ular o‘z Google hisobingizda ham saqlanishi mumkin.
+# Nima uchun foydalaniladi
+- Onlayn o‘ynashingiz, profilingiz va natijalaringizni ko‘rsatish, klub va akademiyalarning ishlashi, o‘yinchilarni haqorat va nohalol o‘yindan himoya qilish uchun.
+# Kimlar ko‘radi
+- Hamma: ismingiz, mamlakatingiz, fotongiz, reytingingiz, ligangiz, mukofotlaringiz, blogdagi yozuvlaringiz va davom etayotgan partiyalaringiz. Foto moderator tekshirgandan keyin ko‘rsatiladi.
+- Do‘stlaringiz va o‘qituvchilaringiz: partiyalaringiz tarixi.
+- Akademiya o‘qituvchilari: baholaringiz va topshiriqlaringiz. O‘qituvchidan kod olgan ota-ona faqat o‘z farzandining natijalarini ko‘radi.
+# Boshqa xizmatlar
+- Supabase: ma’lumotlar saqlanadigan server va hisobga kirish.
+- Google: Google orqali kirish va kirish kodini elektron pochta orqali yuborish.
+- Stockfish: kompyuter tahlili birinchi marta ochilganda dvigatel fayli tests.stockfishchess.org saytidan yuklanadi.
+- Kamil (o‘zingiz yoqsangiz): mikrofon tugma bosilganda yoqiladi. Kamil ovozli javob bergandan keyin suhbat davomini bir necha soniya kutadi; hech narsa aytilmasa, mikrofon o‘chadi. “{speech}” yuklab olingan bo‘lsa, aytilganlar qurilmaning o‘zida matnga aylanadi va ovoz hech qayerga yuborilmaydi. Yuklanmagan bo‘lsa, buni telefoningiz yoki brauzeringizning nutqni tanish xizmati bajaradi (Android’da odatda Google, iPhone’da Apple); ovoz o‘sha kompaniya serveriga yuborilishi mumkin. Ilova aytganlaringizning ovozini saqlamaydi va o‘z serveriga yubormaydi. Javoblar qurilmangizda tayyorlanadi, savollaringiz serverga yuborilmaydi. Javoblarni ozarbayjon tilida ilovaning o‘z ovozi, boshqa tillarda qurilmangizning ovoz xizmati o‘qiydi.
+- Kamil eslab qoladiganlar: ismingiz, savollaringiz va javoblar, “{onlyMe}” yoqilgan bo‘lsa, aytgan gaplaringizdan olingan 3 soniyalik ovoz namunasi. Bular qurilmangizda saqlanadi, ilova ularni serverga yubormaydi. Ism va suhbat telefoningizning zaxira nusxasiga (Google, iCloud) tushishi mumkin, ovoz namunasi tushmaydi. Hammasini {settings} › {kamil} sahifasida o‘chirish mumkin.
+- {helper} (o‘zingiz yoqsangiz): mikrofon Kamildagi kabi ishlaydi, buyruqlarni qurilmangizning o‘zi bajaradi. “{online}” yoqilgan bo‘lsa, aytgan gapingizning ovozi va uni tanishga yordam beradigan shaxmat so‘zlari serverimiz orqali Google’ning nutqni tanish xizmatiga yuboriladi. Serverimiz ovozni ham, matnni ham saqlamaydi, faqat nutqning kunlik davomiyligini sanaydi; Google ularni o‘z qoidalariga muvofiq qayta ishlaydi. Boshqa savollaringiz, oxirgi to‘rtta savol-javob va ochiq taxtadagi vaziyat serverimiz orqali SI xizmatiga (Anthropic yoki OpenAI) yuboriladi. Ovozingiz, ismingiz va elektron pochta manzilingiz u yerga yuborilmaydi. Serverimiz savollarning o‘zini emas, faqat kunlik sonini saqlaydi; SI xizmati ularni o‘z qoidalariga muvofiq muddat davomida saqlashi mumkin. Savollaringizda shaxsiy ma’lumot yozmang. SI xato qilishi mumkin. “Hey Rocky” yoqilsa, ilova ekranda turganda mikrofon ishlaydi va faqat shu so‘zlarni kutadi: ovoz qurilmangizning o‘zida tekshiriladi, saqlanmaydi va hech qayerga yuborilmaydi, odamlar bilan o‘yinda esa mikrofon o‘chadi.
+- Jonli darslar: ovoz faqat mikrofonni o‘zingiz yoqqaningizda, ekran faqat o‘qituvchi uni ko‘rsatganda uzatiladi. Kamera ham faqat uni o‘zingiz yoqqaningizda ishlaydi: o‘qituvchining kamerasini darsning barcha ishtirokchilari, o‘quvchining kamerasini esa faqat o‘qituvchi ko‘radi. Ovoz va tasvir shifrlangan holda to‘g‘ridan-to‘g‘ri ishtirokchilarning qurilmalari orasida boradi, to‘g‘ridan-to‘g‘ri ulanish imkoni bo‘lmasa, uzatuvchi server orqali o‘tadi; yozib olinmaydi va saqlanmaydi. Ulanish uchun Google va Cloudflare serverlaridan foydalaniladi. Bu serverlar va ishtirokchilarning qurilmalari IP manzilingizni ko‘rishi mumkin. Dars ishtirokchilari bir-birining ismini, o‘qituvchi ekranini ko‘rsatganda esa undagi hamma narsani, jumladan bildirishnomalarni ko‘radi.
+- Yangiliklar va YouTube havolalari boshqa saytlarni ochadi; u yerda o‘sha saytlarning qoidalari amal qiladi.
+- Bu xizmatlarning serverlari boshqa mamlakatlarda bo‘lishi mumkin.
+# Saqlash muddati va o‘chirish
+- Ma’lumotlar hisobingiz bor ekan saqlanadi. Hisobni ilovada istalgan vaqtda o‘chirishingiz mumkin: {settings} › {account} › {delete}.
+- Profil, pochta, foto, reyting, do‘stlar, yozuvlar va akademiyadagi ma’lumotlar darhol o‘chiriladi. O‘ynagan partiyalaringiz raqiblaringiz tarixida qoladi, lekin u yerda ismingiz ko‘rsatilmaydi. O‘chirilgan ma’lumotlar serverning zaxira nusxalari va jurnalida cheklangan muddat qolishi mumkin.
+# Huquqlaringiz
+- Ma’lumotlaringizni ilovada ko‘rishingiz va o‘zgartirishingiz mumkin. Ularning nusxasini olish, tuzatish yoki o‘chirish uchun bizga yozing.
+# Bolalar
+- 13 yoshga to‘lmagan bolalar ilovadan faqat ota-onasining ruxsati bilan foydalanishi mumkin. Bolaning ma’lumotlari ruxsatsiz kiritilgan bo‘lsa, bizga yozing, ularni o‘chiramiz.
+# Xavfsizlik
+- Ma’lumotlar shifrlangan ulanish (HTTPS) orqali yuboriladi. Kim nimani ko‘ra olishini server tekshiradi.
+# O‘zgarishlar
+- Siyosat o‘zgarsa, yangi matn va uning sanasi shu sahifada ko‘rsatiladi.
+== terms
+{app} ilovasida profil yaratish orqali ushbu qoidalarni qabul qilasiz.
+# Hisob
+- Ismingiz hech kimni chalg‘itmasligi va haqorat qilmasligi kerak. Hisobingiz bilan qilingan ishlar uchun o‘zingiz javob berasiz. Reytingni oshirish uchun bir nechta hisob ochish mumkin emas.
+# Halol o‘yin
+- Odamlar bilan o‘yinda shaxmat dvigatelidan yoki boshqa kishining yordamidan foydalanish, ataylab yutqazish va natijani oldindan kelishish mumkin emas. Qoida buzilsa, natijalar bekor qilinishi va hisob cheklanishi mumkin.
+# Nimalar taqiqlanadi
+- Haqorat, tahdid, nafrat, kamsitish, zo‘ravonlik va shahvoniy mazmun; reklama va spam; boshqa kishining fotosi yoki shaxsiy ma’lumotlarini ruxsatsiz tarqatish; o‘zini boshqa odam deb tanishtirish.
+- Bolalarni ekspluatatsiya qilish va ularni xavf ostiga qo‘yishga hech qachon yo‘l qo‘yilmaydi: bunday hisoblar o‘chiriladi va vakolatli organlarga xabar beriladi.
+# Shikoyat va bloklash
+- O‘yinchi, foto yoki yozuv ustidan shikoyat qilishingiz va o‘yinchini bloklashingiz mumkin. Moderator shikoyatlarni ko‘rib chiqadi, qoidalarga zid mazmunni o‘chiradi va og‘ir holatlarda hisobni yopadi.
+# Yozuvlaringiz va fotolaringiz
+- Ular sizniki bo‘lib qoladi; siz ularning ilovada ko‘rsatilishiga ruxsat berasiz. Faqat tarqatishga haqqingiz bo‘lgan mazmunni joylang.
+# Akademiyalar va klublar
+- Akademiyani o‘qituvchi, klubni uning egasi boshqaradi. Voyaga yetmagan o‘quvchilar uchun ota-onaning roziligini o‘qituvchi olishi kerak. Darslarning o‘tkazilishi va ilovadan tashqaridagi to‘lovlar uchun ilova javobgar emas.
+# Darslar va ilova
+- Ilovaning ochiq kodli qismlari o‘z litsenziyalari bilan tarqatiladi: {settings} › {licenses}.
+# Javobgarlik
+- Ilova boricha taqdim etiladi: nosozlik, uzilish va ma’lumot yo‘qolishi mumkin. Bu qoidalar qonun sizga bergan huquqlarni cheklamaydi.
+# O‘zgarishlar
+- Qoidalar o‘zgarsa, yangi matn va uning sanasi shu sahifada ko‘rsatiladi.
